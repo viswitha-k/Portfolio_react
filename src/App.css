@@ -1,0 +1,66 @@
+html {
+  scroll-behavior: smooth;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+section{
+	border:2px solid #4b0082;
+	margin : 20px;
+	padding:20px;
+	border-radius: 5px;
+	transition: all 0.3s ease;
+}
+section:hover{
+	transform:scale(1.05);
+	box-shadow: 0 8px rgba(0,0,0,0.2);
+}
+section h2{
+	text-align: center;
+	transition : all 0.1s ease;
+}
+section h2:hover{
+	text-decoration: underline;
+}
+#about{
+	text-align: center;
+	background-color: #8f66ff;
+}
+#education{
+	background-color: #a171ff;
+}
+#education table{
+	margin: 10px auto;
+	border-collapse: collapse;
+	width: 80%;
+}
+table , th , td{
+	border: 1px solid black;
+	padding:10px;
+}
+th,td{
+	text-align: center;
+}
+#skill{
+	background-color: #bd8aff;
+}
+#project{
+	background-color: #c99fff;
+}
+#certificate{
+	background-color:#d0aaff ;
+}
+#contact{
+	background-color:#dab5ff ;
+}
+
+#footer{
+	margin: 0px;
+	padding: 10px;
+	text-align: center;
+	background-color: black;
+	color:white;
+	width:100%;
+}

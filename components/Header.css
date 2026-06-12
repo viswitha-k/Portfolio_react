@@ -1,0 +1,13 @@
+#intro{
+	width:100%;
+	display: flex;
+	gap:20px;
+	align-items:center;
+	justify-content: center;
+	margin:0;
+	padding:20px;
+	background-color: #6836ff;
+}
+img{
+	border-radius: 50%;
+}

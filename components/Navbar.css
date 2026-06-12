@@ -1,0 +1,17 @@
+#nav{
+	display: flex;
+	gap:25px;
+	justify-content: center;
+	padding:20px;
+	background-color: #7b4fff;
+}
+#nav a{
+	font-size: 25px;
+	color: #f0f0f0;
+	text-decoration: none;
+	transition: all 0.1s ease;
+}
+#nav a:hover{
+	text-decoration: underline;
+	color:black;
+}
